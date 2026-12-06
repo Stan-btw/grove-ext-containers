@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "id": "containers",
+  "name": "Containers",
+  "description": "Manage Apple's native Linux containers — list, start, stop, inspect, tail logs, and exec into running containers.",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-containers",
+  "category": "devops",
+  "icon": {
+    "lucide": "Box",
+    "sfSymbol": "shippingbox",
+    "emoji": "📦"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "container",
+    "containers",
+    "docker",
+    "podman",
+    "oci",
+    "image",
+    "images",
+    "linux",
+    "apple"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab"
+  ],
+  "dashboard": {
+    "section": "devops",
+    "label": "Containers",
+    "order": 20,
+    "embedded": true,
+    "popoutWindowId": "containers"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-containers",
+        "title": "Containers",
+        "subtitle": "Manage Apple Linux containers, images & services",
+        "keywords": [
+          "container",
+          "containers",
+          "docker",
+          "linux",
+          "images"
+        ],
+        "icon": {
+          "emoji": "📦"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "containers"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "containers",
+      "label": "Containers",
+      "width": 1120,
+      "height": 740,
+      "singleInstance": true
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
